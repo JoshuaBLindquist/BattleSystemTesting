@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 80825887fe1859f4bbcc1b031cd9f46b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - uiElementPrefab: {fileID: 3712826468962451521, guid: ea8a54ce8aeee3242a11afd91bfa0678, type: 3}
+  - targetPanel: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
